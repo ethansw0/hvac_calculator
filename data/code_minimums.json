@@ -1,0 +1,95 @@
+{
+  "_meta": {
+    "status": "PRELIMINARY. Confirm every value against the adopted code text before relying on it.",
+    "adopted": "Utah Code 15A-2-103 (effective 7/1/2026; page shows 'Superseded 1/1/2027'): 2024 IECC with Utah amendments (Utah Code 15A-3-701, H.B. 65 of the 2026 General Session).",
+    "door_rule": "App assumption: doors use the fenestration U-factor of the zone.",
+    "how_to_fix": "A value of null means 'not entered'. The app refuses to run a code baseline that needs a null value (no silent default). Enter values with Library > Code values."
+  },
+  "Residential": {
+    "edition": "2024 IECC as amended by Utah",
+    "table": "R402.1.2 (maximum assembly U-factors)",
+    "source": "https://up.codes/viewer/utah/iecc-2024/chapter/RE_4/re-residential-energy-efficiency (retrieved 2026-12-08)",
+    "conflict_note": "The Utah Clean Energy Hub page (https://hub.utahcleanenergy.org/wp-content/uploads/2025/10/UPD_Maximum-Assembly-U-Factors-and-Fenestration-Window-Requirements-for-Utah-Climate-Zones-.pdf) lists the 2021 IECC values (for example zone 5 wood frame wall 0.045, ceiling 0.024). Utah's amendments change this table, so confirm which values apply to your permit.",
+    "zones": {
+      "3": {
+        "roof_u": 0.03,
+        "window_u": 0.32,
+        "walls": {
+          "wood": 0.06,
+          "mass": 0.098
+        }
+      },
+      "5": {
+        "roof_u": 0.026,
+        "window_u": 0.32,
+        "walls": {
+          "wood": 0.06,
+          "mass": 0.082
+        }
+      },
+      "6": {
+        "roof_u": 0.026,
+        "window_u": 0.32,
+        "walls": {
+          "wood": 0.06,
+          "mass": 0.06
+        }
+      },
+      "7": {
+        "roof_u": 0.026,
+        "window_u": 0.27,
+        "walls": {
+          "wood": 0.045,
+          "mass": 0.057
+        }
+      }
+    }
+  },
+  "Commercial": {
+    "edition": "2024 IECC (commercial provisions)",
+    "table": "C402 opaque U-factor table; fenestration from Table C402.5",
+    "source": "Fenestration (fixed windows) from Applied Building Technology Group 2024 IECC-C envelope slides (https://www.appliedbuildingtech.com/system/files/2024_iecc-c_envelope_crandellculp.pdf). Opaque roof and wall values could NOT be retrieved from any accessible source.",
+    "zones": {
+      "3": {
+        "roof_u": null,
+        "window_u": null,
+        "walls": {
+          "mass": null,
+          "metal_building": null,
+          "steel_framed": null,
+          "wood_framed": null
+        }
+      },
+      "5": {
+        "roof_u": null,
+        "window_u": 0.34,
+        "walls": {
+          "mass": null,
+          "metal_building": null,
+          "steel_framed": null,
+          "wood_framed": null
+        }
+      },
+      "6": {
+        "roof_u": null,
+        "window_u": 0.34,
+        "walls": {
+          "mass": null,
+          "metal_building": null,
+          "steel_framed": null,
+          "wood_framed": null
+        }
+      },
+      "7": {
+        "roof_u": null,
+        "window_u": 0.28,
+        "walls": {
+          "mass": null,
+          "metal_building": null,
+          "steel_framed": null,
+          "wood_framed": null
+        }
+      }
+    }
+  }
+}

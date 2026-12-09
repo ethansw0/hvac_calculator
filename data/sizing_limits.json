@@ -1,0 +1,32 @@
+{
+  "_source": "Residential: ACCA Manual S limits as printed in the ENERGY STAR National HVAC Design Supplement to Std. 310, Rev 14 (Tables 2 and 3). Percent of the calculated load.",
+  "_note": "Commercial has no Manual S table in the sources found; its values are APP DEFAULTS, not code or Manual S limits. All editable.",
+  "Residential": {
+    "cooling": {
+      "single": {
+        "min": 90,
+        "recommended_max": 115,
+        "allowed_max": 130
+      },
+      "two": {
+        "min": 90,
+        "recommended_max": 120,
+        "allowed_max": 140
+      },
+      "variable": {
+        "min": 90,
+        "recommended_max": 130,
+        "allowed_max": 160
+      }
+    },
+    "heating_furnace": {
+      "min": 100,
+      "recommended_max": 140,
+      "allowed_max": 140
+    }
+  },
+  "Commercial": {
+    "default_margin_pct": 10,
+    "warn_above_pct": 20
+  }
+}

@@ -1,0 +1,6 @@
+# Packages needed to run the app (tested with Python 3.12, customtkinter 6.0.0, matplotlib 3.11.2)
+customtkinter
+matplotlib
+
+# Needed only to run the tests
+pytest

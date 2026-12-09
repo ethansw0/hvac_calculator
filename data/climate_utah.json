@@ -1,0 +1,78 @@
+{
+  "_note": "APPROXIMATE starting values so a new project is not blank. Design temperatures and elevations are rounded; climate zones are the usual zone for each city. Verify against ASHRAE Handbook of Fundamentals / ACCA Manual J Table 1A and IECC Table R301.1 before relying on them. All fields are editable on the Project Setup screen.",
+  "cities": {
+    "Provo (course sheet dT)": {
+      "elevation_ft": 4551,
+      "zone": "5",
+      "outdoor_heat_f": 0,
+      "outdoor_cool_f": 108,
+      "indoor_heat_f": 70,
+      "indoor_cool_f": 75,
+      "_note": "Temperatures chosen to reproduce the course sheet's dT of 70 F heating and 33 F cooling."
+    },
+    "Salt Lake City": {
+      "elevation_ft": 4226,
+      "zone": "5",
+      "outdoor_heat_f": 7,
+      "outdoor_cool_f": 97,
+      "indoor_heat_f": 70,
+      "indoor_cool_f": 75
+    },
+    "Ogden": {
+      "elevation_ft": 4300,
+      "zone": "5",
+      "outdoor_heat_f": 6,
+      "outdoor_cool_f": 96,
+      "indoor_heat_f": 70,
+      "indoor_cool_f": 75
+    },
+    "Logan": {
+      "elevation_ft": 4535,
+      "zone": "6",
+      "outdoor_heat_f": 0,
+      "outdoor_cool_f": 94,
+      "indoor_heat_f": 70,
+      "indoor_cool_f": 75
+    },
+    "Park City": {
+      "elevation_ft": 7000,
+      "zone": "6",
+      "outdoor_heat_f": -5,
+      "outdoor_cool_f": 87,
+      "indoor_heat_f": 70,
+      "indoor_cool_f": 75
+    },
+    "Cedar City": {
+      "elevation_ft": 5800,
+      "zone": "5",
+      "outdoor_heat_f": 5,
+      "outdoor_cool_f": 95,
+      "indoor_heat_f": 70,
+      "indoor_cool_f": 75
+    },
+    "Moab": {
+      "elevation_ft": 4025,
+      "zone": "5",
+      "outdoor_heat_f": 12,
+      "outdoor_cool_f": 103,
+      "indoor_heat_f": 70,
+      "indoor_cool_f": 75
+    },
+    "Vernal": {
+      "elevation_ft": 5300,
+      "zone": "6",
+      "outdoor_heat_f": -2,
+      "outdoor_cool_f": 94,
+      "indoor_heat_f": 70,
+      "indoor_cool_f": 75
+    },
+    "St. George": {
+      "elevation_ft": 2860,
+      "zone": "3",
+      "outdoor_heat_f": 25,
+      "outdoor_cool_f": 106,
+      "indoor_heat_f": 70,
+      "indoor_cool_f": 75
+    }
+  }
+}

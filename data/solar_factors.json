@@ -1,0 +1,12 @@
+{
+  "_note": "Defaults for solar heat gain through windows. Editable in the app (Library menu) and per project.",
+  "_source": "Course Excel 'Simple Heat Load Calculator', Totals sheet defaults (used only as starting values).",
+  "solar_factors_btuh_per_ft2": {
+    "N": 35,
+    "S": 150,
+    "E": 40,
+    "W": 200
+  },
+  "shade_coefficient": 0.7,
+  "people_btuh": 300
+}

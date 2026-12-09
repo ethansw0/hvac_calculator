@@ -1,0 +1,110 @@
+{
+  "format": "hvac-calculator-project",
+  "version": 1,
+  "project": {
+    "name": "Course sheet example",
+    "building_type": "Commercial",
+    "city": "Provo (course sheet dT)",
+    "elevation_ft": 4551.0,
+    "climate_zone": "5",
+    "indoor_heat_f": 70.0,
+    "outdoor_heat_f": 0.0,
+    "indoor_cool_f": 75.0,
+    "outdoor_cool_f": 108.0,
+    "k_override": 0.91,
+    "supply_dt_heat": 40,
+    "supply_dt_cool": 20,
+    "solar_factors": {
+      "N": 35.0,
+      "S": 100.0,
+      "E": 40.0,
+      "W": 100.0
+    },
+    "shade_coefficient": 0.6,
+    "people_btuh": 300.0,
+    "safety_margin_pct": 0.0,
+    "friction_rate": 0.08,
+    "max_velocity_fpm": 1500.0,
+    "max_aspect_ratio": 4.0,
+    "envelope_known": true,
+    "comfort_margin_pct": 10.0,
+    "equipment_type": "Air conditioner",
+    "compressor": "single",
+    "rooms": [
+      {
+        "name": "Executive",
+        "floor_area": 300,
+        "ceiling_height": 9,
+        "space_type": "Office space",
+        "occupants": 3,
+        "roof_area": 300,
+        "roof_u": 0.05,
+        "wall_area": 456,
+        "wall_u": 0.07,
+        "wall_type": "metal_building",
+        "window_area": 132,
+        "window_u": 0.6,
+        "door_area": 0,
+        "door_u": 0.5,
+        "north_window": 44,
+        "south_window": 0.0,
+        "east_window": 0.0,
+        "west_window": 88,
+        "shade": null,
+        "lights_w": 200,
+        "equip_w": 400,
+        "oa_mode": "cfm",
+        "oa_value": 24
+      },
+      {
+        "name": "Open Office",
+        "floor_area": 650,
+        "ceiling_height": 9,
+        "space_type": "Office space",
+        "occupants": 11,
+        "roof_area": 650,
+        "roof_u": 0.05,
+        "wall_area": 408,
+        "wall_u": 0.07,
+        "wall_type": "metal_building",
+        "window_area": 132,
+        "window_u": 0.6,
+        "door_area": 0,
+        "door_u": 0.5,
+        "north_window": 132,
+        "south_window": 0.0,
+        "east_window": 0.0,
+        "west_window": 0.0,
+        "shade": null,
+        "lights_w": 300,
+        "equip_w": 1100,
+        "oa_mode": "cfm",
+        "oa_value": 88
+      }
+    ],
+    "segments": [
+      {
+        "name": "Main trunk",
+        "parent": "",
+        "rooms": [],
+        "length_ft": 20.0
+      },
+      {
+        "name": "Branch: Executive",
+        "parent": "Main trunk",
+        "rooms": [
+          "Executive"
+        ],
+        "length_ft": 12.0
+      },
+      {
+        "name": "Branch: Open Office",
+        "parent": "Main trunk",
+        "rooms": [
+          "Open Office"
+        ],
+        "length_ft": 12.0
+      }
+    ]
+  }
+}

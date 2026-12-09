@@ -1,0 +1,48 @@
+{
+  "_source": "International Mechanical Code 2024, Table 403.3.1.1, as shown by UpCodes (Utah IMC 2024), retrieved 2026-12-08. Utah Code 15A-2-103 adopts the 2024 IMC. Confirm against the adopted text.",
+  "_note": "rp = CFM per person, ra = CFM per ft2. Dwelling units use the larger of 0.35 ACH and 15 CFM per person.",
+  "Commercial": {
+    "Office space": {
+      "rp": 5,
+      "ra": 0.06
+    },
+    "Conference room": {
+      "rp": 5,
+      "ra": 0.06
+    },
+    "Reception area": {
+      "rp": 5,
+      "ra": 0.06
+    },
+    "Main entry lobby": {
+      "rp": 5,
+      "ra": 0.06
+    },
+    "Break room": {
+      "rp": 5,
+      "ra": 0.12
+    },
+    "Classroom (age 9 plus)": {
+      "rp": 10,
+      "ra": 0.12
+    },
+    "Retail sales floor": {
+      "rp": 7.5,
+      "ra": 0.12
+    },
+    "Restaurant dining room": {
+      "rp": 7.5,
+      "ra": 0.18
+    },
+    "Corridor": {
+      "rp": 0,
+      "ra": 0.06
+    }
+  },
+  "Residential": {
+    "Dwelling unit (living areas)": {
+      "min_ach": 0.35,
+      "min_cfm_per_person": 15
+    }
+  }
+}

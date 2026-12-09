@@ -1,0 +1,55 @@
+{
+  "_note": "Example assemblies for the U-value drop-downs. They are starting points, NOT code values and not a design reference. Edit freely.",
+  "assemblies": [
+    {
+      "name": "Course sheet roof",
+      "kind": "roof",
+      "u": 0.05
+    },
+    {
+      "name": "Course sheet wall",
+      "kind": "wall",
+      "u": 0.07
+    },
+    {
+      "name": "Course sheet window",
+      "kind": "window",
+      "u": 0.6
+    },
+    {
+      "name": "Course sheet door",
+      "kind": "door",
+      "u": 0.5
+    },
+    {
+      "name": "Example well-insulated roof",
+      "kind": "roof",
+      "u": 0.025
+    },
+    {
+      "name": "Example well-insulated wall",
+      "kind": "wall",
+      "u": 0.05
+    },
+    {
+      "name": "Example double-pane window",
+      "kind": "window",
+      "u": 0.45
+    },
+    {
+      "name": "Example low-e double-pane window",
+      "kind": "window",
+      "u": 0.3
+    },
+    {
+      "name": "Example single-pane window",
+      "kind": "window",
+      "u": 1.0
+    },
+    {
+      "name": "Example insulated door",
+      "kind": "door",
+      "u": 0.2
+    }
+  ]
+}
