@@ -4,7 +4,7 @@ The validation plan is section 12 of `spec.md`. This file records each run. Add 
 
 | Date | Commit | Command | Passed | Failed | Notes |
 |---|---|---|---|---|---|
-| 2026-12-08 | (add hash) | `xvfb-run -a python -m pytest` | 163 | 0 | First full run of the finished app (150 engine tests + 13 interface tests) |
+| 2026-12-08 | cf80e02 | `xvfb-run -a python -m pytest` | 163 | 0 | First full run of the finished app (150 engine tests + 13 interface tests) |
 
 ## Run of 2026-12-08, by test file
 

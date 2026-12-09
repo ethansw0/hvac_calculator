@@ -3,7 +3,7 @@
 - **Course:** BYU CCE 270, Final Project, Part 2
 - **Author:** Ethan Woolley (solo project, approved by the instructor)
 - **Last updated:** 2026-12-08
-- **Problem approved by:** [TA or instructor name, date]
+- **Problem approved by:** ⚠️ **[NOT YET APPROVED: add TA or instructor name and date]**
 - **Status:** built; 163 automated tests pass (see `validation_results.md`)
 
 ## 1. Purpose
@@ -161,7 +161,7 @@ The draft spec was reviewed before any code was written. Findings and decisions:
 | A drawn duct network is a large build | Segment table with a parent column | Accepted |
 | Tests could reuse the code's own formulas | Expected values come from the course sheet or hand calculation | Accepted |
 
-**Review run on:** [date from your prompt log].
+**Review run on:** 2026-12-03 (prompt log entry 19:33).
 
 ## 12. Validation plan
 
