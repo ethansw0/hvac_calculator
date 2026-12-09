@@ -89,7 +89,7 @@ docs/              screenshots
 
 ## Contribution report
 
-This was a solo project, which the instructor approved.
+This was a solo project.
 
 | Member | Contribution |
 |---|---|
